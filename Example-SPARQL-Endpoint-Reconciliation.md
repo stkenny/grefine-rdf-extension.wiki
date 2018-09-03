@@ -1,4 +1,4 @@
-## Example
+
 This is a simple example showing how RDF can be extracted and interlinked to [DBpedia](http://dbpedia.org/) from a sample [CSV](https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/downloads/example/GDPS.csv) file.
 The example will use a list of GDP pre country values as of 2009 according to the [World Databank](http://data.worldbank.org/).
 The figure below shows a snippet of the data
