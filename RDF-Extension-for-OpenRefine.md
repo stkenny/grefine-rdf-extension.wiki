@@ -1,5 +1,3 @@
-# RDF Extension for OpenRefine
-
 This project adds a graphical user interface(GUI) for exporting data of OpenRefine projects as interlinked RDF data. Data can be reconciled against any SPARQL endpoint or RDF dump. The reconciled data can then be exported as RDF based on a template graph. These all are supported by a friendly graphical interface.
 
 ## Quick Start
