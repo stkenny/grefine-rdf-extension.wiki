@@ -3,7 +3,7 @@ This is a simple example showing how RDF can be extracted and interlinked to [DB
 The example will use a list of GDP pre country values as of 2009 according to the [World Databank](http://data.worldbank.org/).
 The figure below shows a snippet of the data
 
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/imgs/example/gdps.png|gdps data example]]
+[[images/gdps.png|gdps data example]]
 
 The intended RDF we want to export should look like (for one of the lines):
 
@@ -23,17 +23,17 @@ Notice that we want to use DBpedia URIs for countries instead of coining new one
 
 After creating a project in OpenRefine, we will define a new reconciliation service against DBpedia. From the "RDF" menu select **Add reconciliation service** then **Based on SPARQL endpoint**. Fill in the details as shown below.
 
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/imgs/example/details.png|alt=Service settings]]
+[[images/details.png|alt=Service settings]]
 
 Choose **start reconciling...** from the column drop down menu of the "Country Name" column. Select the "DBpedia" service that we have just added. As shown below, type guessing will suggest a list of types. Select dbo:Country as it best fits our data.
 
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/imgs/example/reconciliation.png|alt=Reconciliation type guessing]]
+[[images/reconciliation.png|alt=Reconciliation type guessing]]
 
 Go ahead with the **start reconciling** button. After a while, OpenRefine presents reconciliation results with facets about the reconciliation decision and top candidate score. You might need to spend some time resolving ambiguity when multiple suggestions are provided.
 
 Use **Edit RDF Skeleton...** command available under the "RDF" menu to design the following skeleton for export:
 
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/imgs/example/schema.png|alt=Export schema]]
+[[images/schema.png|alt=Export schema]]
 
 * We set the base URI at the top of the dialog to http://example.org/data#
 * We added "dc" vocabulary using add prefix
@@ -42,10 +42,10 @@ Use **Edit RDF Skeleton...** command available under the "RDF" menu to design th
 * To use the reconciled URI from DBpedia we have to use the following GREL expression: cell.recon.match.id when defining the country node (see figure below)
 * The figure below shows an example of a node dialog (the Constant 2009 node)
 
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/imgs/example/node_config.png|alt=Node dialog]]
+[[images/node_config.png|alt=Node dialog]]
 
 Notice the custom expression used to define the URI. The preview/edit shows sample values of the first 10 rows as shown below
 
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/imgs/example/preview_uri.png|alt=Export preview]]
+[[images/preview_uri.png|alt=Export preview]]
 
 After saving the skeleton, RDF data can be exported in RDF/XML or Turtle from the Export menu (You can download the result RDF data of the example RDF/XML , Turtle).

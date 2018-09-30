@@ -15,7 +15,7 @@ It is recommended that you have an active internet connection during the first r
 3. Restart OpenRefine
 
 Open an existing project or create a new one. You should see an RDF button in the upper right corner as shown below
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/imgs/rdf_button.png|alt=rdf extension button]]
+[[images/rdf_button.png|alt=rdf extension button]]
 
 ## Feature
 
