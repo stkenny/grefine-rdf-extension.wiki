@@ -21,7 +21,7 @@ The intended RDF we want to export should look like (for one of the lines):
 
 Notice that we want to use DBpedia URIs for countries instead of coining new ones. 
 
-After creating a project in OpenRefine, we will define a new reconciliation service against DBpedia. From the "RDF" menu select **Add reconciliation service** then **Based on SPARQL endpoint**. Fill in the details as shown below.
+After creating a new project in OpenRefine by importing the sample [CSV file](downloads/example/GDPS.csv), we define a new reconciliation service against DBpedia. From the "RDF" menu select **Add reconciliation service** then **Based on SPARQL endpoint**. Fill in the details as shown below.
 
 [[images/details.png|alt=Service settings]]
 
