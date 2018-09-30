@@ -4,7 +4,7 @@ Create an OpenRefine project from the CSV file that can be exported from the [Go
 
 [[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/website/files/dump/screenshots/universities.png]]
 
-Define a new reconciliation service based on the [RDF dump](https://github.com/stkenny/grefine-rdf-extension/blob/orefine/web%20page/downloads/example/organisations.ttl) provided by the NY Times describing organizations. Select **Based on RDF file...** from the RDF menu as shown in the figure below.
+Define a new reconciliation service based on the [RDF dump](downloads/example/organisations.ttl) provided by the NY Times describing organizations. Select **Based on RDF file...** from the RDF menu as shown in the figure below.
 
 [[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/website/files/dump/screenshots/add-service.png]]
 
