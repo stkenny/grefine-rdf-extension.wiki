@@ -4,7 +4,7 @@ This project adds a graphical user interface(GUI) for exporting data of OpenRefi
 
 ## Quick Start
 
-You need to have OpenRefine (version 3.0-rc.1) installed on your machine.
+You need to have OpenRefine (version 3.0-rc.1+) installed on your machine.
 
 1. If it does not exist, create a folder named extensions/rdf-extension under your user workspace directory for OpenRefine. The latter should be located in the following places depending on your operating system:
     * Linux ~/.local/share/OpenRefine/extensions
