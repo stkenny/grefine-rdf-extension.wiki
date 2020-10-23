@@ -2,7 +2,7 @@ This example will reconcile [the list of 100 top universities from  the Guardian
 
 Create an OpenRefine project from the CSV file that can be exported from the [Google spreadsheet provided by the Guardian Data Blog](https://spreadsheets.google.com/ccc?key=0AonYZs4MzlZbdEVfN3d1ejhQTnZlSW1SWnpVcml1Ymc&hl=en). A snippet is shown in the figure below.
 
-[[https://github.com/stkenny/grefine-rdf-extension/blob/orefine/website/files/dump/screenshots/universities.png]]
+[[https://github.com/stkenny/grefine-rdf-extension/blob/main/website/files/dump/screenshots/universities.png]]
 
 Define a new reconciliation service based on the [RDF dump](downloads/example/organisations.ttl) provided by the NY Times describing organizations. Select **Based on RDF file...** from the RDF menu as shown in the figure below.
 
